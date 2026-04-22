@@ -93,9 +93,7 @@ Any static host works: upload `moneymoves.html`, enable HTTPS, and you’re done
 
 ## Demo
 
-**Walkthrough:** [MoneyMoves on YouTube](https://youtu.be/3DdkBBJOHsM)
-
-*(Optional: add screenshots—dashboard, budget donut, game results.)*
+[![MoneyMoves demo](https://img.youtube.com/vi/3DdkBBJOHsM/0.jpg)](https://youtu.be/3DdkBBJOHsM)
 
 ---
 
